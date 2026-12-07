@@ -36,21 +36,15 @@
     <h1>Everyday Home Privacy Policy</h1>
     <!-- page-notice:start（ページだけの案内。ポリシー本文ではない） -->
     <aside aria-label="Revision notice" style="margin:0 0 16px;padding:8px 12px;border:2px solid var(--rule);border-radius:8px;">
-      <p style="margin:0;"><strong>Notice</strong> (page note): Updated on November 27, 2026. U.S. weather, English display and order details are available in app version 0.4.0 and later.</p>
+      <p style="margin:0;"><strong>Notice</strong> (page note): Updated on December 8, 2026. The new dial tone and button sound settings are available in app version 0.4.1 and later.</p>
       <details style="margin:4px 0 0;">
         <summary style="cursor:pointer;padding:8px 0;min-height:32px;">Details (main changes and more)</summary>
       <p style="margin:4px 0 0;">This notice is part of this page, not of the privacy policy itself. The privacy policy shown inside the app is the text included in the version of the app you are using.</p>
-      <p style="margin:8px 0 0;"><strong>Main changes (from the November 24, 2026 version)</strong></p>
+      <p style="margin:8px 0 0;"><strong>Main changes (from the November 27, 2026 version)</strong></p>
       <ul>
-        <li>For U.S. weather forecasts (U.S. National Weather Service, NWS), we explain where the app connects, what is sent (latitude and longitude rounded to two decimal places, and the forecast location number) and how your current location is handled. [Available in app version 0.4.0 and later]</li>
-        <li>We rewrote the explanation of when weather forecasts for Japan are obtained, what reaches the source, and how to set up the weather, to match the current screens and behavior.</li>
-        <li>We explain that, for inquiries, the app saves up to two orders’ order IDs, purchase dates and times and related information only on the phone, and that you can copy the order ID. [Available in app version 0.4.0 and later]</li>
-        <li>We explain that your choice of display language (Japanese or English) is saved and is not included in backups. [Available in app version 0.4.0 and later]</li>
-        <li>We explain the Google Play billing component records in more detail: what they contain and how they are stored on the phone (records are deleted after they are sent, and records that cannot be sent become subject to deletion after 7 days).</li>
-        <li>We added to the explanation that the app reads whether the phone is charging for the battery display.</li>
-        <li>We updated the lists of what is and is not included in backup and moving to a new phone, to match the above.</li>
-        <li>An English page (https://totokotolab.github.io/itsumono-home-privacy/en/) is now available. The Japanese and English versions are intended to have the same meaning.</li>
-        <li>We changed how revisions are announced: the latest text is available on the public pages, and the app shows the text included in its version.</li>
+        <li>We added a purpose for reading the phone's sound mode (normal / vibrate / silent): matching the sounds and vibration of this app's buttons to the sound mode. As before, the sound mode and volume that are read are not saved and are not sent outside the phone. [Available in app version 0.4.1 and later]</li>
+        <li>We added dial tone and button sounds to the settings saved on the phone. The setting for vibration when pressed was already available in earlier versions, and we made clear that only whether each of the three is on or off is saved. [Dial tone and button sounds are available in app version 0.4.1 and later]</li>
+        <li>We made clear that whether button sounds and vibration are on or off is included in backup and moving to a new phone.</li>
       </ul>
       </details>
     </aside>
@@ -174,11 +168,11 @@
     </ul>
     <h3>Sound mode of the phone</h3>
     <ul>
-      <li>To show the current sound mode (normal / vibrate / silent) on the home screen and switch it when you choose, the app reads Android's ringer mode, the ringtone volume and maximum volume, whether the phone has a fixed volume, and whether the &quot;Do Not Disturb access&quot; permission is granted.</li>
-      <li>The only thing the app changes is Android's ringer mode, when you choose it on the sound mode screen. The app never directly changes volume values, the volume of videos, music or alarms, or the Do Not Disturb setting.</li>
+      <li>To show the current sound mode (normal / vibrate / silent) on the home screen and switch it when you choose, and to match the sounds and vibration of this app's buttons to the sound mode, the app reads Android's ringer mode, the ringtone volume and maximum volume, whether the phone has a fixed volume, and whether the &quot;Do Not Disturb access&quot; permission is granted.</li>
+      <li>The only phone setting the app changes is Android's ringer mode, when you choose it on the sound mode screen. The app never directly changes volume values, the volume of videos, music or alarms, or the Do Not Disturb setting.</li>
       <li>When the ringer mode is switched, the way ringtones and notification sounds play, or the Do Not Disturb state, may also change because of Android or the phone. How it changes depends on the Android version and the phone model (on Android 7 to 8, &quot;Silent&quot; may be treated as Do Not Disturb).</li>
       <li>When the sound mode is changed in the phone settings or with the volume buttons, the app reads it again to update the display.</li>
-      <li>The sound mode and volume that are read are used only for display and are not saved. They are not sent outside the phone.</li>
+      <li>The sound mode that is read is used for display and to control the sounds and vibration of this app's buttons. The volume that is read is used for display. They are not saved and are not sent outside the phone.</li>
     </ul>
     <h3>Text-to-speech</h3>
     <ul>
@@ -198,7 +192,7 @@
     <h3>Other</h3>
     <ul>
       <li>The battery level, whether the phone is charging, and the Wi-Fi and mobile data settings (on/off) are only read for display. They are not saved or sent outside the phone. The network type in the billing component records is separate from these settings (see section 2). The app does not read Wi-Fi network names or the list of nearby Wi-Fi networks.</li>
-      <li>Settings such as display mode, phone color, vibration, and clock format are saved on the phone.</li>
+      <li>Settings such as display mode, phone color, dial tone, button sounds, vibration when pressed, and clock format are saved on the phone. For dial tone, button sounds and vibration when pressed, only whether each is on or off is saved (the sound mode and volume that are read are not saved).</li>
       <li>Your choice of display language (Japanese or English) is saved only on the phone and is not included in the app's backup or moving to a new phone. On Android 13 and later it is also applied to Android's &quot;App languages&quot; setting. Whether that setting moves to a new phone depends on Android.</li>
     </ul>
     <h2>4. Permissions used</h2>
@@ -225,7 +219,7 @@
     </ul>
     <h2>6. Backup and moving to a new phone</h2>
     <ul>
-      <li>Android cloud backup and moving between phones include settings such as the display mode and color, the names and phone numbers in one-touch call and My info, the apps you chose and the weather settings (whether to show the weather, the version of the communication explanation you confirmed in an earlier version, the country, the number of the area in Japan, the name, state, latitude and longitude of the U.S. place and an indication of whether it was chosen from your current location, and the temperature unit), as well as the trial record for moving and the record of which trial notices you answered. If a trial record is restored, the remaining time is determined using that record.</li>
+      <li>Android cloud backup and moving between phones include settings such as the display mode and color, whether button sounds and vibration are on or off, the names and phone numbers in one-touch call and My info, the apps you chose and the weather settings (whether to show the weather, the version of the communication explanation you confirmed in an earlier version, the country, the number of the area in Japan, the name, state, latitude and longitude of the U.S. place and an indication of whether it was chosen from your current location, and the temperature unit), as well as the trial record for moving and the record of which trial notices you answered. If a trial record is restored, the remaining time is determined using that record.</li>
       <li>Phone-specific records that help determine the trial, purchase check records, order records for inquiries, billing component records, notification records, recently used apps, forecasts obtained, NWS forecast location information and your choice of display language are not included in the current backup or moving to a new phone. On a new phone, use the same Google account as for the purchase, and you can check the purchase status again on Google Play from &quot;Already purchased?&quot; in the app.</li>
       <li>For cloud backup (saving to your Google account), the app specifies that on Android 12 and later, backup is made only when the phone can encrypt it. On Android 9 to 11, it specifies that backup is made only when encryption on the phone is enabled. On Android 7.0 to 8.1, this cannot be specified.</li>
       <li>Moving directly to a new phone (phone-to-phone transfer) is included under conditions separate from cloud backup (the phone encryption condition for the cloud does not apply).</li>
@@ -261,7 +255,7 @@
       <li>日本語 (Japanese): <a href="https://totokotolab.github.io/itsumono-home-privacy/">https://totokotolab.github.io/itsumono-home-privacy/</a></li>
       <li>English: <a href="https://totokotolab.github.io/itsumono-home-privacy/en/">https://totokotolab.github.io/itsumono-home-privacy/en/</a></li>
     </ul>
-    <p>Effective date: November 27, 2026</p>
+    <p>Effective date: December 8, 2026</p>
   </main>
 </body>
 </html>
